@@ -1,6 +1,6 @@
 {
   "name": "remark-code-import",
-  "description": "📝 Populate code blocks from files",
+  "description": "\ud83d\udcdd Populate code blocks from files",
   "version": "1.1.1",
   "engines": {
     "node": ">= 12"
@@ -31,7 +31,7 @@
     "gatsby-plugin"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "test": "NODE_OPTIONS=--experimental-vm-modules npx jest",
     "prepare": "npm run build"
   },
